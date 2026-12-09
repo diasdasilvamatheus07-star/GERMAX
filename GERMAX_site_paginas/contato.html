@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre em contato com a GERMAX Administradora de Seguros em Confresa-MT e solicite orientação ou cotação pelo WhatsApp.">
+  <title>Contato e Cotação | GERMAX</title>
+  <link rel="icon" href="assets/logo-germax.png">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    try {
+      const direction = sessionStorage.getItem('germax-page-transition-direction');
+      if (direction === 'forward' || direction === 'backward') {
+        document.documentElement.classList.add('page-enter-' + direction);
+        sessionStorage.removeItem('germax-page-transition-direction');
+      }
+    } catch (_) {}
+  </script>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Atendimento em Confresa e região — Mato Grosso</span>
+      <span class="top-right">
+        WhatsApp: <a href="https://wa.me/5566984261760">(66) 98426-1760</a> ·
+        <a href="mailto:germaxcorretora@outlook.com">germaxcorretora@outlook.com</a>
+        <a class="footer-instagram" href="https://www.instagram.com/germaxcorretora/" target="_blank" rel="noopener noreferrer">Instagram: @germaxcorretora </a>
+      </span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GERMAX — início">
+        <img src="assets/logo-germax.png" alt="GERMAX Administradora de Seguros" style="width:310px;height:auto">
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a class="active" href="index.html">Início</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="sobre.html">Sobre a GERMAX</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+
+      <a class="btn btn-dark nav-cta" href="contato.html">Fale conosco </a>
+    </div>
+  </header>
+
+  <div class="christmas-ribbon" aria-label="Feliz Natal">
+    <strong>Feliz Natal!</strong>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Início</a> / Contato
+        </div>
+        <span class="eyebrow" style="color:#e1e5e8">Estamos à disposição</span>
+        <h1 class="title">Vamos conversar sobre o que você deseja proteger?</h1>
+        <p class="lead">Escolha o canal mais conveniente ou preencha o formulário para preparar uma mensagem de atendimento pelo WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-3">
+          <article class="contact-card reveal">
+            <div class="contact-icon">✆</div>
+            <h3>WhatsApp</h3>
+            <p>Fale diretamente com a GERMAX para tirar dúvidas e iniciar sua cotação.</p>
+            <a class="text-btn" href="https://wa.me/5566984261760?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20GERMAX." target="_blank" rel="noopener">(66) 98426-1760 </a>
+          </article>
+
+          <article class="contact-card reveal">
+            <div class="contact-icon">✉</div>
+            <h3>E-mail</h3>
+            <p>Envie uma mensagem para registrar sua dúvida ou solicitação.</p>
+            <a class="text-btn" href="mailto:germaxcorretora@outlook.com">germaxcorretora@outlook.com </a>
+          </article>
+
+          <article class="contact-card reveal">
+            <div class="contact-icon">⌖</div>
+            <h3>Endereço</h3>
+            <p>Avenida Canaã, Centro, prédio do Santander, 1º piso, Confresa-MT.</p>
+            <a class="text-btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+Cana%C3%A3+Centro+Confresa+MT+Brasil" target="_blank" rel="noopener">Ver localização ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container split" style="align-items:start">
+        <div>
+          <span class="eyebrow">Solicitação de cotação</span>
+          <h2 class="title-sm">Conte um pouco sobre o que você precisa.</h2>
+          <p class="lead">Preencha as informações abaixo. Ao enviar, o WhatsApp será aberto com a mensagem pronta para você revisar e encaminhar à GERMAX.</p>
+
+          <div class="contact-card" style="margin-top:24px">
+            <h3>Como funciona?</h3>
+            <ul class="check-list">
+              <li>Você informa seu contato e o tipo de seguro desejado.</li>
+              <li>A mensagem é organizada no seu navegador, sem cadastro neste site.</li>
+              <li>Você revisa o conteúdo e decide se deseja enviar pelo WhatsApp.</li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="quote-form" class="form" novalidate>
+          <h3 style="font:600 28px 'Outfit','Outfit',Arial,sans-serif;margin:0 0 8px">Fale com a equipe</h3>
+          <p class="muted" style="font-size:12px;margin:0 0 22px">Os campos com * são obrigatórios.</p>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label for="name">Nome completo *</label>
+              <input id="name" name="name" autocomplete="name" required minlength="3" placeholder="Seu nome">
+            </div>
+
+            <div class="field">
+              <label for="phone">WhatsApp *</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(66) 99999-9999">
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+            </div>
+
+            <div class="field full">
+              <label for="product">Qual seguro deseja conhecer? *</label>
+              <select id="product" name="product" required>
+                <option value="">Selecione</option>
+                <option>Automóvel</option>
+                <option>Motocicleta</option>
+                <option>Vida</option>
+                <option>Residencial</option>
+                <option>Empresarial</option>
+                <option>Saúde</option>
+                <option>Rural / Agronegócio</option>
+                <option>Viagem</option>
+                <option>Outro / Ainda não sei</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="city">Cidade / UF *</label>
+              <input id="city" name="city" required placeholder="Ex.: Confresa-MT">
+            </div>
+
+            <div class="field full">
+              <label for="message">Como podemos ajudar? (opcional)</label>
+              <textarea id="message" name="message" placeholder="Conte brevemente o que deseja proteger ou esclarecer..."></textarea>
+            </div>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" required>
+            <span>Autorizo o uso destas informações para atendimento desta solicitação e contato pela GERMAX. Evite enviar documentos ou dados pessoais sensíveis.</span>
+          </label>
+
+          <button type="submit" class="btn btn-dark" style="width:100%">Preparar mensagem no WhatsApp </button>
+          <div class="notice" role="status" aria-live="polite"></div>
+
+          <p class="form-note">O site não envia nem armazena o formulário em servidor. A mensagem só será encaminhada após você confirmar o envio no WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="localizacao">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Onde estamos</span>
+          <h2 class="title-sm">Visite a GERMAX em Confresa.</h2>
+          <p class="lead">Avenida Canaã, Centro, prédio do Santander, 1º piso — Confresa, Mato Grosso, Brasil.</p>
+        </div>
+
+        <iframe
+          class="map-box"
+          title="Mapa da região central de Confresa-MT"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Avenida%20Cana%C3%A3%2C%20Centro%2C%20Confresa%2C%20MT%2C%20Brasil&t=&z=15&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+
+        <p class="form-note">A marcação do mapa é aproximada; confirme o endereço pelo contato antes de se deslocar.</p>
+      </div>
+    </section>
+
+          <a class="help-card" href="https://www.instagram.com/germaxcorretora/" target="_blank" rel="noopener noreferrer" aria-label="Acessar Instagram da GERMAX">
+            <span class="help-icon" aria-hidden="true">◎</span>
+            <span class="help-label">Instagram</span>
+            <strong>@germaxcorretora</strong>
+            <span class="help-detail">Acompanhe nossas novidades e conteúdos</span>
+            <span class="help-action">Acessar perfil </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/logo-germax.png" alt="GERMAX">
+          <p>Orientação em seguros para pessoas, famílias, empresas e produtores da região de Confresa-MT.</p>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="seguros.html">Seguros</a>
+            <a href="sobre.html">Sobre a GERMAX</a>
+            <a href="contato.html">Contato</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Fale com a gente</h4>
+          <div class="footer-links">
+            <a href="tel:+5566984261760">(66) 98426-1760</a>
+            <a href="mailto:germaxcorretora@outlook.com">germaxcorretora@outlook.com</a>
+            <a href="#localizacao">Avenida Canaã, Confresa-MT</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© <span data-year></span> GERMAX Administradora de Seguros.</span>
+        <span>Confresa — Mato Grosso, Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/5566984261760" target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
+  <button class="back-top" aria-label="Voltar ao topo"></button>
+
+  <script src="script.js"></script>
+</body>
+</html>

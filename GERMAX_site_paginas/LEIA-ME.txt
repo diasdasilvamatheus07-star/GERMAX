@@ -1,0 +1,42 @@
+GERMAX — SITE MULTIPÁGINAS
+
+Arquivos:
+- index.html: página inicial com apresentação da empresa e carrossel automático de imagens.
+- seguros.html: página dedicada às modalidades de seguro; cada cartão abre uma janela com detalhes.
+- sobre.html: informações institucionais, proposta, valores e dados de relacionamento.
+- contato.html: canais de contato, endereço, mapa e formulário que prepara mensagem para WhatsApp.
+- styles.css: estilos compartilhados.
+- script.js: menu mobile, carrossel, janelas de detalhes, formulário, FAQ e interações.
+- assets/: logotipo oficial, imagem institucional e mascote oficial GERMAX (arquivo mascote-germax.webp).
+
+PUBLICAR NO RENDER (STATIC SITE):
+1. Extraia o ZIP.
+2. Envie a pasta GERMAX_site_paginas para um repositório GitHub ou mantenha seu conteúdo como raiz do repositório.
+3. No Render, crie um Static Site conectado ao repositório.
+4. Build Command: deixe vazio.
+5. Publish Directory: GERMAX_site_paginas (se a pasta permanecer dentro do repositório) ou . (se você copiar os arquivos de dentro dela para a raiz do repositório).
+6. A página inicial é index.html.
+
+IMPORTANTE:
+- Mantenha assets, styles.css e script.js junto das quatro páginas HTML.
+- O carrossel e outras fotografias usam imagens externas do Unsplash; as fontes usam Google Fonts. Esses recursos dependem de conexão com a internet.
+- O formulário abre o WhatsApp para revisão e envio; não grava dados em banco de dados.
+- Confirme o registro SUSEP e todos os dados institucionais antes de colocar o site no ar.
+
+
+BLOCO FINAL DE ATENDIMENTO:
+Todas as páginas incluem a seção “Como podemos ajudar?”, com WhatsApp (66) 98426-1760, endereço na Avenida Canaã, Centro, prédio do Santander, 1º piso, Confresa-MT, Instagram @germaxcorretora e o mascote animado. O mascote aparece em um painel interativo com link para o WhatsApp e também nas janelas “Saiba mais” dos seguros. O movimento é feito por CSS e respeita a preferência do visitante por movimento reduzido.
+
+TIPOGRAFIA ATUALIZADA
+Os títulos utilizam Outfit e os textos/interface utilizam DM Sans, duas fontes sem serifa pensadas para leitura em telas. As fontes são carregadas pelo Google Fonts e precisam de conexão com a internet na primeira visualização.
+
+
+NAVEGAÇÃO COM TRANSIÇÃO
+As quatro páginas continuam separadas (Início, Seguros, Sobre a GERMAX e Contato). Ao clicar nos links do menu ou em links internos para outra página, o conteúdo desliza horizontalmente como uma apresentação: indo para a próxima seção, entra pela direita; voltando, entra pela esquerda. A transição só acontece após o clique do visitante; não é um slideshow automático. O efeito respeita a configuração de movimento reduzido do dispositivo.
+
+
+ATUALIZAÇÃO NATALINA — DEZEMBRO 2026
+- Carrossel da página inicial com fotografias de inverno: Rockefeller Center (Wikimedia Commons), carro vermelho na neve (Unsplash) e centro histórico de Ljubljana (Travel Slovenia). As imagens externas precisam de internet para carregar.
+- O mascote natalino existente foi mantido no tamanho e proporção originais.
+- A logo de Natal fornecida foi aplicada com o gorro posicionado sobre a cabeça da águia. O gorro não é aplicado ao mascote.
+- Efeito de neve leve em CSS, com suporte a movimento reduzido do sistema.
